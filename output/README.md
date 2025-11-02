@@ -50,8 +50,4 @@ Get-ChildItem *.png | Where-Object {$_.LastWriteTime -lt (Get-Date).AddDays(-7)}
 Remove-Item *.png
 ```
 
-## 📝 Gitignore
-
-This directory is configured to be ignored by git to avoid committing image files to the repository.
-
-Only this README file is tracked in version control.
+By: Ali Rajabpour Sanati
